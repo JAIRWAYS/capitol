@@ -1655,5 +1655,13 @@
   "codeUrl": "https://github.com/LyonMathPrep/repquest",
   "githubUsername": "LyonMathPrep",
   "imageSrc": "/gallery/placeholder.svg"
+},
+{
+  "recordId": "JAIRWAYS-MigraineZone",
+  "projectName": "Migraine Zone",
+  "demoUrl": "https://migraine-zone.streamlit.app/",
+  "codeUrl": "https://github.com/JAIRWAYS/Migraine-Zone",
+  "githubUsername": "JAIRWAYS",
+  "imageSrc": "/gallery/screenshots/<your-username>-<your-project-name>.webp"
 }
 ]
